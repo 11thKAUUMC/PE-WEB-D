@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background: #f5f6f8;
+    color: #111111;
+    font-family: system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  }
+}
